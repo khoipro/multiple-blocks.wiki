@@ -1,0 +1,1 @@
+The guide was here: https://github.com/WordPress/gutenberg/tree/master/packages/editor/src/components/inner-blocks
