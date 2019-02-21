@@ -19,5 +19,5 @@ edit: function() {
 
 **Child elements**
 
-- PanelBody
+- [PanelBody](https://github.com/khoipro/multiple-blocks/wiki/PanelBody)
 - PanelRow
