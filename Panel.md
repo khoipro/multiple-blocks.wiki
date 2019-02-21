@@ -10,7 +10,7 @@ import { Panel, PanelBody, PanelRow } from '@wordpress/components';
 
 Add as a child element of `InspectorControls`
 
-```
+```javascript
 edit() {
 <InspectorControls>
   <Panel header="My Panel">
